@@ -45,10 +45,10 @@ export async function POST(request: NextRequest) {
             <style>
               body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
               .container { max-width: 600px; margin: 0 auto; padding: 20px; }
-              .header { background-color: #2563eb; color: white; padding: 20px; text-align: center; }
+              .header { background-color: #dc2626; color: white; padding: 20px; text-align: center; }
               .content { background-color: #f9fafb; padding: 20px; border-radius: 5px; margin-top: 20px; }
               .field { margin-bottom: 15px; }
-              .label { font-weight: bold; color: #1e40af; }
+              .label { font-weight: bold; color: #991b1b; }
               .value { color: #374151; }
             </style>
           </head>
